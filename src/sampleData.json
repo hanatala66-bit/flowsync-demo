@@ -1,5 +1,5 @@
 {
-  "siteName": "Northstar Harbor · DC 407",
+  "siteName": "Northstar Harbor",
   "containers": [
     { "id": "FS-4201", "supplier": "Solstice Grove Foods", "door": "D01", "slot": "06:00", "status": "unloading", "minutesUntilFree": 510, "detentionRate": 145, "discrepancies": 1 },
     { "id": "FS-4202", "supplier": "Lantern Harbor Home", "door": "D02", "slot": "10:00", "status": "arriving", "minutesUntilFree": 95, "detentionRate": 155, "discrepancies": 3 },

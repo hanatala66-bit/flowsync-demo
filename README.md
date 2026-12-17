@@ -1,4 +1,4 @@
-# FlowSync 407
+# FlowSync
 
 A static React + Vite inbound warehouse control demo. It runs in the browser, uses the sample model in `src/sampleData.json`, calculates its estimates locally, and saves edits to local storage. No server, sign-in or API key is required.
 
@@ -34,4 +34,4 @@ Every supplier, container, operational count, cost and trend is invented sample 
 
 ## GitHub Pages
 
-This folder is the app root when published to the `flowsync-407-demo` repository. The Vite base path is `/flowsync-407-demo/`, and `.github/workflows/pages.yml` builds and deploys `dist` to GitHub Pages on pushes to `main` or a manual dispatch. Set the repository's Pages source to **GitHub Actions**.
+This folder is the app root when published to the `flowsync-demo` repository. The Vite base path is `/flowsync-demo/`, and `.github/workflows/pages.yml` builds and deploys `dist` to GitHub Pages on pushes to `main` or a manual dispatch. Set the repository's Pages source to **GitHub Actions**.

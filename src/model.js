@@ -2,7 +2,7 @@ import sampleData from './sampleData.json' with { type: 'json' };
 
 export const DOORS = ['D01', 'D02', 'D03', 'D04'];
 export const TIME_SLOTS = ['06:00', '08:00', '10:00', '12:00', '14:00', '16:00', '18:00', '20:00'];
-export const STORAGE_KEY = 'flowsync-407-demo-state';
+export const STORAGE_KEY = 'flowsync-demo-state';
 
 export function createInitialState() {
   return structuredClone(sampleData);

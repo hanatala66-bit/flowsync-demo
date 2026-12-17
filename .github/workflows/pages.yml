@@ -1,4 +1,4 @@
-name: Deploy FlowSync 407 demo
+name: Deploy FlowSync demo
 
 on:
   push:

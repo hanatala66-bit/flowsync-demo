@@ -55,7 +55,7 @@ function App() {
   const [screen, setScreen] = useState('tower');
   const [theme, setTheme] = useState(() => {
     try {
-      return window.localStorage.getItem('flowsync-407-theme') || 'dark';
+      return window.localStorage.getItem('flowsync-theme') || 'dark';
     } catch {
       return 'dark';
     }
@@ -68,7 +68,7 @@ function App() {
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
     try {
-      window.localStorage.setItem('flowsync-407-theme', theme);
+      window.localStorage.setItem('flowsync-theme', theme);
     } catch {
       setStorageMessage('Theme preference could not be saved in this browser.');
     }
@@ -144,9 +144,9 @@ function App() {
         <div className="brand">
           <div className="brand-mark">F<span>.</span></div>
           <div className="brand-copy">FlowSync<small>INBOUND CONTROL</small></div>
-          <span className="brand-number">407</span>
+          
         </div>
-        <div className="site-switcher"><span className="site-pulse" /><span><b>Northstar Harbor</b><small>Distribution center · 407</small></span><span className="site-chevron">⌄</span></div>
+        <div className="site-switcher"><span className="site-pulse" /><span><b>Northstar Harbor</b><small>Distribution center</small></span><span className="site-chevron">⌄</span></div>
         <nav className="side-nav" aria-label="Main navigation">
           {['OPERATIONS', 'INTELLIGENCE'].map((group) => (
             <div className="nav-group" key={group}>
@@ -175,7 +175,7 @@ function App() {
         </nav>
         <div className="sidebar-bottom">
           <div className="model-status"><span className="model-status-dot" /><span><b>Local model active</b><small>Saved in this browser</small></span></div>
-          <div className="sidebar-foot">FlowSync 407 <span>·</span> Demo environment</div>
+          <div className="sidebar-foot">FlowSync <span>·</span> Demo environment</div>
         </div>
       </aside>
 
@@ -222,7 +222,7 @@ function App() {
           {screen === 'financial' && <FinancialImpact state={state} />}
           {screen === 'recommendations' && <Recommendations state={state} onApply={handleApply} onReject={handleReject} />}
 
-          <footer className="page-footer"><span>FlowSync 407 <i>·</i> Front-end prototype</span><span>Sample data: invented names, values and outcomes. No live WMS, ERP, carrier or payroll connections.</span></footer>
+          <footer className="page-footer"><span>FlowSync <i>·</i> Front-end prototype</span><span>Sample data: invented names, values and outcomes. No live WMS, ERP, carrier or payroll connections.</span></footer>
         </div>
       </main>
     </div>
