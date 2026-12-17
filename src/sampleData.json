@@ -1,0 +1,37 @@
+{
+  "siteName": "Northstar Harbor · DC 407",
+  "containers": [
+    { "id": "FS-4201", "supplier": "Solstice Grove Foods", "door": "D01", "slot": "06:00", "status": "unloading", "minutesUntilFree": 510, "detentionRate": 145, "discrepancies": 1 },
+    { "id": "FS-4202", "supplier": "Lantern Harbor Home", "door": "D02", "slot": "10:00", "status": "arriving", "minutesUntilFree": 95, "detentionRate": 155, "discrepancies": 3 },
+    { "id": "FS-4203", "supplier": "Cedar Arc Textiles", "door": "D02", "slot": "10:00", "status": "waiting", "minutesUntilFree": 250, "detentionRate": 155, "discrepancies": 2 },
+    { "id": "FS-4204", "supplier": "Copper Finch Goods", "door": "D03", "slot": "08:00", "status": "arriving", "minutesUntilFree": 390, "detentionRate": 135, "discrepancies": 0 },
+    { "id": "FS-4205", "supplier": "Solstice Grove Foods", "door": "D04", "slot": "12:00", "status": "arriving", "minutesUntilFree": 820, "detentionRate": 145, "discrepancies": 1 },
+    { "id": "FS-4206", "supplier": "Lantern Harbor Home", "door": "D01", "slot": "14:00", "status": "scheduled", "minutesUntilFree": 1040, "detentionRate": 155, "discrepancies": 2 },
+    { "id": "FS-4207", "supplier": "Cedar Arc Textiles", "door": "D03", "slot": "16:00", "status": "scheduled", "minutesUntilFree": 1280, "detentionRate": 155, "discrepancies": 4 },
+    { "id": "FS-4208", "supplier": "Copper Finch Goods", "door": "D04", "slot": "18:00", "status": "scheduled", "minutesUntilFree": 1520, "detentionRate": 135, "discrepancies": 1 }
+  ],
+  "shifts": [
+    { "id": "early", "label": "Early shift", "window": "06:00–14:00", "demand": 19, "available": 16 },
+    { "id": "swing", "label": "Swing shift", "window": "14:00–22:00", "demand": 15, "available": 15 },
+    { "id": "night", "label": "Night shift", "window": "22:00–06:00", "demand": 11, "available": 12 }
+  ],
+  "reserveStaff": 4,
+  "suppliers": [
+    { "name": "Solstice Grove Foods", "containers": 18, "discrepancies": 7, "reported": 6, "previousRate": 0.31, "trend": [3, 5, 4, 7] },
+    { "name": "Lantern Harbor Home", "containers": 15, "discrepancies": 9, "reported": 7, "previousRate": 0.48, "trend": [7, 5, 8, 9] },
+    { "name": "Cedar Arc Textiles", "containers": 12, "discrepancies": 6, "reported": 5, "previousRate": 0.42, "trend": [2, 4, 6, 6] },
+    { "name": "Copper Finch Goods", "containers": 14, "discrepancies": 3, "reported": 3, "previousRate": 0.29, "trend": [4, 3, 5, 3] }
+  ],
+  "assumptions": {
+    "detentionSarPerHour": 155,
+    "overtimeSarPerHour": 52,
+    "queueHoursAvoided": 2,
+    "overtimeHoursPerShortAssociate": 2.5,
+    "operatingDaysPerYear": 260,
+    "implementationSar": 68000,
+    "supportSarPerYear": 12000
+  },
+  "applied": [],
+  "rejected": [],
+  "demoActive": false
+}
